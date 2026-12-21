@@ -1,0 +1,10 @@
+bitcoin-puzzle-search/
+├── package.json
+├── vercel.json
+├── public/
+│   └── index.html
+└── api/
+    ├── progress.js
+    ├── found.js
+    ├── sessions.js
+    └── found-list.js
